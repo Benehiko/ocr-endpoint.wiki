@@ -16,7 +16,7 @@ On Ubuntu 18:
 
 on Ubuntu 16:
 
-    sudo apt install maven git openjdk-9-jdk
+    sudo apt install maven git openjdk-9-jdk-headless
 
 2. Build
 
