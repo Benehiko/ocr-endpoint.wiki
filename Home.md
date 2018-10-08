@@ -8,20 +8,23 @@ This is the Restful endpoint used in combination with the ocr-core server for th
 
 Setting up the spring boot Restful endpoint is quite easy and only needs a few steps.
 
-1. Install Maven, Git, Java 9+
+#### Install Maven, Git, Java 9+
 
-On Ubuntu 18:
+**On Ubuntu 18:**
 
     sudo apt install maven git default-jdk
 
-on Ubuntu 16:
+**On Ubuntu 16:**
 
     sudo apt install maven git openjdk-9-jdk-headless
 
-2. Build
+#### Build
 
+    git clone git@github.com:Benehiko/ocr-endpoint.git
+    cd ocr-endpoint/
     mvn clean install
+    cd target/
 
-3. Execute jar located in "target" folder
+#### Execute jar located in "target" folder
 
-    java -jar Ocr-endpoint.jar
+    java -jar ocr-endpoint.jar
